@@ -1,5 +1,6 @@
 package org.neetcode;
 
+import org.neetcode.problems.AnagramGroups;
 import org.neetcode.problems.ContainsDuplicate;
 import org.neetcode.problems.TwoSum;
 import org.neetcode.problems.ValidAnagram;
@@ -15,5 +16,7 @@ public class Main {
         System.out.println(ValidAnagram.isAnagramHashMaps("racecar", "raceacr"));
 
         System.out.println(Arrays.toString(TwoSum.twoSum(new int[]{2, 6, 5, 4}, 10)));
+
+        System.out.println(AnagramGroups.groupAnagrams(new String[]{"x"}));
     }
 }
