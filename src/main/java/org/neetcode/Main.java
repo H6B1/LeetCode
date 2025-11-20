@@ -20,6 +20,7 @@ public class Main {
         // EncodeandDecodeStrings (MEDIUM)
         String encoded = EncodeandDecodeStrings.encode(List.of(new String[]{"neet", "code", "love", "you"}));
         System.out.println(EncodeandDecodeStrings.decode(encoded));
-
+        // Product of Array Except Self
+        System.out.println(Arrays.toString(ProductsofArrayExceptSelf.productExceptSelf_v1(new int[]{1, 2, 4, 6})));
     }
 }
