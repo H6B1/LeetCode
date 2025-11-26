@@ -14,4 +14,30 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
+    <dependencies>
+        <!-- wymuszamy kompatybilne Groovy -->
+        <dependency>
+            <groupId>org.apache.groovy</groupId>
+            <artifactId>groovy</artifactId>
+            <version>5.0.2</version>   <!-- lub nowsza 4.x -->
+            <scope>test</scope>
+        </dependency>
+
+        <!-- Spock dla Groovy 4 -->
+        <dependency>
+            <groupId>org.spockframework</groupId>
+            <artifactId>spock-core</artifactId>
+            <version>2.4-M7-groovy-5.0</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- JUnit Platform engine (jeśli potrzebne) -->
+        <dependency>
+            <groupId>org.junit.platform</groupId>
+            <artifactId>junit-platform-engine</artifactId>
+            <version>6.0.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
 </project>

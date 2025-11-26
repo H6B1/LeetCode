@@ -51,21 +51,19 @@ public class ProductsofArrayExceptSelf {
         return result;
     }
 
-    // TODO: FIX ISSUS, ADD SUBRIGHTPRODUCT AND UPDATE ITERATIONS
     public static int[] productExceptSelf_v2(int[] nums) {
-
         int[] result = new int[nums.length];
-        result[0] = result[nums.length-1] = 1;
+        result[0] = result[nums.length - 1] = 1;
 
         for (int i = 1; i < nums.length; i++) {
-            result[i] = nums[i] * nums[i-1];
+            result[i] = result[i-1] * nums[i - 1];
         }
 
-
-        for (int i = nums.length - 2; i >= 0; i--) {
-            result[i] = nums[i] * result[i+1];
+        int subRightProduct = 1;
+        for (int i = nums.length - 1; i >= 0; i--) {
+            result[i] = subRightProduct * result[i];
+            subRightProduct *= nums[i];
         }
-
         return result;
     }
 }
