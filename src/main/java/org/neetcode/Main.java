@@ -1,6 +1,6 @@
 package org.neetcode;
 
-import org.neetcode.problems.*;
+import org.neetcode.problems.arraysandhashing.*;
 
 import java.util.Arrays;
 import java.util.List;

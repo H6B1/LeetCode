@@ -1,4 +1,4 @@
-package org.neetcode.problems;
+package org.neetcode.problems.arraysandhashing;
 
 import java.util.*;
 

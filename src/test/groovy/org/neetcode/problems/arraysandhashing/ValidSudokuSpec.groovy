@@ -1,4 +1,5 @@
-package org.neetcode.problems
+package org.neetcode.problems.arraysandhashing
+
 
 import spock.lang.Specification
 import spock.lang.Unroll
