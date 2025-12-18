@@ -12,7 +12,7 @@ public class TopKFrequentElement {
         for (int num : nums) {
             counts.putIfAbsent(num, 0);
             counts.computeIfPresent(num, (n, f) -> f + 1);
-//            counts.put(num, counts.getOrDefault(num, 0) + 1);
+            // counts.put(num, counts.getOrDefault(num, 0) + 1);
         }
 
         for (int i = 0; i <= nums.length; i++) {
@@ -24,10 +24,9 @@ public class TopKFrequentElement {
         }
 
         ArrayList<Integer> result = new ArrayList<>();
-        for (int i = buckets.size() - 1; i >= 0 && result.size() < k; i++) {
+        for (int i = buckets.size() - 1; i >= 0 && result.size() < k; i--) {
 
-            // TODO fix out of bound exc
-            for (int j = 0; j < Math.min(buckets.get(i).size(), k - result.size()); j++) {
+            for (int j = 0; j < buckets.get(i).size() && result.size() < k; j++) {
                 result.add(buckets.get(i).get(j));
             }
         }
